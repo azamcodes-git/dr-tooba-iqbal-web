@@ -114,7 +114,7 @@ export function generateMetadata({
       siteName: localize(siteConfig.doctorName, locale),
       images: [
         {
-          url: "/images/doctor-placeholder.svg",
+          url: "/images/doctor-placeholder.jpg",
           width: 560,
           height: 620,
           alt: t.hero.imageAlt

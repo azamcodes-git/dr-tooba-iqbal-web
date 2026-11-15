@@ -57,7 +57,7 @@ export function loadAllBlogPostsMeta(): BlogPostFrontmatter[] {
       categoryUr: String(data.categoryUr ?? "خواتین کی صحت"),
       serviceSlug: String(data.serviceSlug ?? "general-gynecology"),
       approvalStatus: String(
-        data.approvalStatus ?? "[DRAFT — REQUIRES CLIENT MEDICAL APPROVAL]"
+        data.approvalStatus ?? "[REQUIRES APPROVAL]"
       )
     };
   });

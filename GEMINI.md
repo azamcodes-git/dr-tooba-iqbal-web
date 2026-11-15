@@ -221,7 +221,7 @@ dr-tooba-iqbal-web/
   2. `uti-prevention-and-care.mdx`
   3. `pregnancy-cramps-vs-labour.mdx`
   4. `understanding-pcos-hormonal-balance.mdx`
-- Every post displays: Author byline (`Dr. Tooba Iqbal, MBBS, MCPS`), `"Last Medically Reviewed"` date, a `[DRAFT — REQUIRES CLIENT MEDICAL APPROVAL]` flag, and a prominent educational disclaimer box.
+- Every post displays: Author byline (`Dr. Tooba Iqbal, MBBS, MCPS`), `"Last Medically Reviewed"` date, a `[REQUIRES APPROVAL]` flag, and a prominent educational disclaimer box.
 
 ### Page 6: Legal (`src/app/[locale]/privacy/page.tsx` & `disclaimer/page.tsx`)
 - **Privacy Policy (`/privacy`)**: Explains data minimization (only name, phone, clinic choice, preferred date, short note), purpose (scheduling only), encryption in transit & at rest, 90-day maximum retention policy, zero third-party ad trackers, and contact channel for immediate data deletion.

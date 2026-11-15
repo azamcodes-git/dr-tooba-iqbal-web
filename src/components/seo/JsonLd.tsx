@@ -65,7 +65,7 @@ export function buildPhysicianAndClinicsSchema(locale: Locale = "en") {
     jobTitle: localize(siteConfig.title, locale),
     description: localize(siteConfig.bioSummary, locale),
     url: localeBaseUrl,
-    image: `${siteUrl}/images/doctor-placeholder.svg`,
+    image: `${siteUrl}/images/doctor-placeholder.jpg`,
     telephone: siteConfig.whatsappNumberE164,
     medicalSpecialty: ["Gynecologic", "Obstetric"],
     knowsLanguage: ["en", "ur"],

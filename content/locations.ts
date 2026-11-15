@@ -54,8 +54,8 @@ export const clinicLocations: ClinicLocation[] = [
     },
     // [CONFIRM WITH CLIENT — Confirm exact display name: Doctors Hospital / Smile Clinic]
     name: {
-      en: "Multan Clinic — Doctors Hospital / Smile Clinic",
-      ur: "ملتان کلینک — ڈاکٹرز ہسپتال / سمائل کلینک"
+      en: "Doctors Hospital / Smile Clinic, Multan ",
+      ur: " ڈاکٹرز ہسپتال / سمائل کلینک ، ملتان"
     },
     hospitalOrClinicBadge: {
       en: "Doctors Hospital / Smile Clinic",
@@ -70,7 +70,7 @@ export const clinicLocations: ClinicLocation[] = [
     addressRegion: "Punjab",
     postalCode: "60000",
     addressCountry: "PK",
-    // [CONFIRM WITH CLIENT — Confirm exact hours, e.g., 4:00 PM – 8:00 PM]
+    // [Confirm exact hours, e.g., 4:00 PM – 8:00 PM]
     timings: {
       en: "Tuesday to Saturday (Call/WhatsApp to confirm exact slot)",
       ur: "منگل تا ہفتہ (مخصوص وقت کی تصدیق کے لیے کال یا واٹس ایپ کریں)"
@@ -121,16 +121,16 @@ export const clinicLocations: ClinicLocation[] = [
       ur: "خان گڑھ"
     },
     name: {
-      en: "Khangarh Clinic — Awan Surgical Centre",
-      ur: "خان گڑھ کلینک — اعوان سرجیکل سینٹر"
+      en: "Awan Surgical Centre, Khangarh",
+      ur: " اعوان سرجیکل سنٹر، خان گڑھ"
     },
     hospitalOrClinicBadge: {
       en: "Awan Surgical Centre, Khangarh",
-      ur: "اعوان سرجیکل سینٹر، خان گڑھ"
+      ur: "اعوان سرجیکل سنٹر، خان گڑھ"
     },
     address: {
       en: "Awan Surgical Centre, Khangarh, Muzaffargarh District, Punjab, Pakistan",
-      ur: "اعوان سرجیکل سینٹر، خان گڑھ، ضلع مظفر گڑھ، پنجاب، پاکستان"
+      ur: "اعوان سرجیکل سنٹر، خان گڑھ، ضلع مظفر گڑھ، پنجاب، پاکستان"
     },
     streetAddress: "Awan Surgical Centre, Main Road, Khangarh",
     addressLocality: "Khangarh, Muzaffargarh",

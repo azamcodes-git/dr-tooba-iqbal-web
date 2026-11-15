@@ -68,7 +68,7 @@ export const siteConfig: SiteConfig = {
   // [CONFIRM WITH CLIENT, PMDC NO: ______]
   credentials: "MBBS, MCPS",
   // [CONFIRM WITH CLIENT, PMDC NO: ______ — Replace placeholder with verified PMDC Registration Number before launch]
-  pmdcRegistrationNumber: "[CONFIRM WITH CLIENT, PMDC NO: ______]",
+  pmdcRegistrationNumber: "[PMDC NO: ______]",
   pmdcVerificationNote: {
     en: "Registered Medical Practitioner & Specialist in Obstetrics and Gynecology (PMDC verification details updated upon clinic confirmation).",
     ur: "رجسٹرڈ میڈیکل پریکٹیشنر اور ماہرِ امراضِ نسواں و زچگی (پی ایم ڈی سی رجسٹریشن کی تفصیلات کلینک کی تصدیق کے مطابق اپ ڈیٹ کی جاتی ہیں)۔"
@@ -107,10 +107,10 @@ export const siteConfig: SiteConfig = {
         ur: "ایم سی پی ایس (امراضِ نسواں و زچگی)"
       },
       institution: {
-        en: "College of Physicians and Surgeons Pakistan (CPSP) [CONFIRM WITH CLIENT]",
+        en: "College of Physicians and Surgeons Pakistan (CPSP) [CONFIRM]",
         ur: "کالج آف فزیشنز اینڈ سرجنز پاکستان (CPSP) [کلائنٹ سے تصدیق طلب]"
       },
-      year: "[CONFIRM WITH CLIENT]",
+      year: "[CONFIRM ]",
       note: {
         en: "Postgraduate specialist qualification in Obstetrics & Gynecology.",
         ur: "امراضِ نسواں اور زچگی میں پوسٹ گریجویٹ اسپیشلسٹ قابلیت۔"
@@ -122,10 +122,10 @@ export const siteConfig: SiteConfig = {
         ur: "ایم بی بی ایس (بیچلر آف میڈیسن اینڈ سرجری)"
       },
       institution: {
-        en: "Accredited Medical University, Punjab, Pakistan [CONFIRM WITH CLIENT]",
+        en: "Accredited Medical University, Punjab, Pakistan [CONFIRM]",
         ur: "مستند میڈیکل یونیورسٹی، پنجاب، پاکستان [کلائنٹ سے تصدیق طلب]"
       },
-      year: "[CONFIRM WITH CLIENT]",
+      year: "[CONFIRM]",
       note: {
         en: "Foundational medical and surgical training with house job rotation in OB/GYN.",
         ur: "بنیادی طبی و جراحی تعلیم بمعہ گائنی و زچگی ہاؤس جاب ٹریننگ۔"
@@ -135,16 +135,16 @@ export const siteConfig: SiteConfig = {
   // [CONFIRM WITH CLIENT — Confirm active society memberships before launch]
   memberships: [
     {
-      en: "Registered Medical Practitioner — Pakistan Medical & Dental Council (PMDC) [CONFIRM WITH CLIENT]",
-      ur: "رجسٹرڈ میڈیکل پریکٹیشنر — پاکستان میڈیکل اینڈ ڈینٹل کونسل (PMDC) [کلائنٹ سے تصدیق طلب]"
+      en: "Registered Medical Practitioner — Pakistan Medical & Dental Council (PMDC) [CONFIRM ]",
+      ur: "رجسٹرڈ میڈیکل پریکٹیشنر — پاکستان میڈیکل اینڈ ڈینٹل کونسل (PMDC) [ تصدیق طلب]"
     },
     {
-      en: "Member — College of Physicians and Surgeons Pakistan (CPSP) [CONFIRM WITH CLIENT]",
-      ur: "ممبر — کالج آف فزیشنز اینڈ سرجنز پاکستان (CPSP) [کلائنٹ سے تصدیق طلب]"
+      en: "Member — College of Physicians and Surgeons Pakistan (CPSP) [CONFIRM ]",
+      ur: "ممبر — کالج آف فزیشنز اینڈ سرجنز پاکستان (CPSP) [ تصدیق طلب]"
     },
     {
-      en: "Society of Obstetricians & Gynaecologists of Pakistan (SOGP) — [CONFIRM WITH CLIENT]",
-      ur: "سوسائٹی آف آبسٹیٹریشنز اینڈ گائناکالوجسٹس آف پاکستان (SOGP) — [کلائنٹ سے تصدیق طلب]"
+      en: "Society of Obstetricians & Gynaecologists of Pakistan (SOGP) — [CONFIRM ]",
+      ur: "سوسائٹی آف آبسٹیٹریشنز اینڈ گائناکالوجسٹس آف پاکستان (SOGP) — [ تصدیق طلب]"
     }
   ],
   whatsappNumberE164: "+923101777649",

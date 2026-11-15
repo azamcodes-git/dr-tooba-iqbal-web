@@ -49,7 +49,7 @@ export interface ClinicalService {
  * 5 Core Health Focus Cards for the Home Page (`CoreFocusGrid.tsx`).
  * Every card links directly to `/services#[slug]` and its dedicated detail page.
  *
- * [CONFIRM WITH CLIENT — Review clinical descriptions before public launch]
+ * [CONFIRM with Dr.tooba — Review clinical descriptions before public launch]
  */
 export const coreFocusItems: CoreFocusItem[] = [
   {
@@ -148,7 +148,7 @@ export const coreFocusItems: CoreFocusItem[] = [
  * 4 Clinical Service Categories (`content/services.ts`).
  * Powers `/[locale]/services` and `/[locale]/services/[slug]`.
  *
- * [CONFIRM WITH CLIENT — Review clinical scope and patient preparation notes]
+ * [CONFIRM with Dr. Tooba — Review clinical scope and patient preparation notes]
  */
 export const clinicalServices: ClinicalService[] = [
   {

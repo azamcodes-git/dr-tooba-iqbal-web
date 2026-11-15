@@ -89,7 +89,7 @@ export function Hero({ locale }: HeroProps) {
           <div className="mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
             <div className="relative overflow-hidden rounded-3xl border-2 border-brand-rose bg-white p-3 shadow-card">
               <Image
-                src="/images/doctor-placeholder.svg"
+                src="/images/doctor-placeholder.jpg"
                 alt={t.hero.imageAlt}
                 width={560}
                 height={620}

@@ -73,7 +73,7 @@ export default function AboutPage({
             <div className="mx-auto w-full max-w-sm lg:col-span-4">
               <div className="overflow-hidden rounded-2xl border border-brand-rose bg-card-tint p-3">
                 <Image
-                  src="/images/doctor-placeholder.svg"
+                  src="/images/doctor-placeholder.jpg"
                   alt={t.hero.imageAlt}
                   width={560}
                   height={620}

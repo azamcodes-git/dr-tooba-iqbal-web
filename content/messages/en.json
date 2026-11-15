@@ -49,7 +49,7 @@
   "aboutTeaser": {
     "eyebrow": "Meet Your Specialist",
     "heading": "Dr. Tooba Iqbal (MBBS, MCPS)",
-    "subtitle": "Consultant Gynecologist & Obstetrician — Multan & Khangarh",
+    "subtitle": "Consultant Gynecologist & Obstetrician  Multan & Khangarh",
     "readMoreCta": "View Full Credentials & Philosophy",
     "bookWithDoctor": "Schedule a Consultation"
   },
@@ -107,7 +107,7 @@
     "authorPrefix": "Written & Medically Reviewed by",
     "lastReviewedLabel": "Last Medically Reviewed",
     "readingTimeLabel": "min read",
-    "draftApprovalBadge": "[DRAFT — REQUIRES CLIENT MEDICAL APPROVAL]",
+    "draftApprovalBadge": "[REQUIRES APPROVAL]",
     "educationalBannerTitle": "Educational Information Only — Not Personal Medical Advice",
     "readArticle": "Read Full Article",
     "backToBlog": "Back to All Health Tips",
